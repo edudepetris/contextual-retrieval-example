@@ -61,3 +61,9 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
+
+gem "neighbor" # Nearest neighbor search for Rails
+gem "sqlite-vec", "0.1.7.alpha.2" # SQLite vector extension for nearest neighbor search
+gem "baran" # Text Splitter for Large Language Model datasets.
+gem "ruby_llm" # Ruby wrapper for Large Language Models
+gem "dotenv-rails" # Load environment variables from .env files
